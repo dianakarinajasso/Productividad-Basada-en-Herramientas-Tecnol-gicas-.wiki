@@ -6,7 +6,7 @@ Para poder ejecutar el programa es necesario contar con la versión de java más
 1)	Descargar de la página de Netbeans (https://netbeans.org/downloads/ ) la versión  completa del IDE (versión que incluye el servidor de apache)
 
 
-2 )     Descargar el proyecto del repositorio
+2)     Descargar el proyecto del repositorio
 
 3)      Descomprimir el archivo para obtener la carpeta del proyecto
 
