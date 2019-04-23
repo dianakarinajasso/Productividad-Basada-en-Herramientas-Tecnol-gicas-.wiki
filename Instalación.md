@@ -1,19 +1,21 @@
 # Instalación
 
+## ¿Cómo instalar el ambiente de desarrollo?
 Para poder ejecutar el programa es necesario contar con la versión de java más reciente, instalar Net beans, My sql.
+Descargar de la página de Netbeans (https://netbeans.org/downloads/ ) la versión  completa del IDE (versión que incluye el servidor de apache)
 
+## ¿Cómo ejecutar pruebas manualmente?
 
-1)	Descargar de la página de Netbeans (https://netbeans.org/downloads/ ) la versión  completa del IDE (versión que incluye el servidor de apache)
+Descargar el proyecto del repositorio
 
+Descomprimir el archivo para obtener la carpeta del proyecto
 
-2)     Descargar el proyecto del repositorio
+Abrimos la carpeta del proyecto
 
-3)      Descomprimir el archivo para obtener la carpeta del proyecto
+Iniciamos el ejecutable
 
-4)      Abrimos la carpeta del proyecto
+## ¿Cómo implementar la solución en producción en un ambiente local o en la nube como Heroku?
 
-5)      Iniciamos el ejecutable
-
-6)      VM que correrá el Rol de Servidor Web Apache Tomcat
+VM que correrá el Rol de Servidor Web Apache Tomcat
 
 Es importante que tengamos la ultima versión de java instalada en nuestro equipo.
