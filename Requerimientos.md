@@ -3,7 +3,7 @@
 
   
 * 	Servidor de aplicación Apache Tomcat 
-* 	Java EE 7
+* 	Java EE 
 * 	HTML5/JavaScript
 * 	MySQL
 * 	Netbeans 
