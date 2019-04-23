@@ -1,8 +1,6 @@
 
 # Requerimientos
 
-## Requerimientos software
- 
   
 * •	Servidor de aplicación Apache Tomcat 
 * •	Java EE 7
